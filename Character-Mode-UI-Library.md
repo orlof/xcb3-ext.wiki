@@ -8,10 +8,6 @@
     INCLUDE "lib_ui.bas"
 ```
 3. Modify the configuration parameters in lib_ui.bas to suit your needs.
-
-Configuration Parameters
-Configure the following parameters in the lib_ui.bas file:
-
 ```basic
     REM *********************************
     REM     CONFIGURATION PARAMETERS
