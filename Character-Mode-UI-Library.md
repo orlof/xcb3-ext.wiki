@@ -161,9 +161,10 @@ Waits for the user to trigger an event.
   - see SetEvents()
 ***
 
-### Text Methods
+## Text Methods
 
 The library provides several methods to add text to panels.
+***
 
 #### Left(Y AS BYTE, Text AS String*20, TextColor AS BYTE, Focusable AS BYTE)
 Adds left-aligned text to the panel.
