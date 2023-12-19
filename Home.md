@@ -43,6 +43,6 @@ Access a suite of utilities and tools that streamline development tasks, from fi
 |---------|---------|-------------|
 | lib-rnd.bas |1.0|High performance random number generator|
 | lib-sysinfo.bas | 1.0 |Library to detect to NTSC/PAL, 50/60Hz and SID chip |
-| lib-tod.bas | not yet released |Library to utilize Time Of Day clock |
+| lib-time.bas | not yet released |Library to utilize Time Of Day clock |
 
 Let's celebrate the retro charm and endless possibilities of the Commodore 64!
