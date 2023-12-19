@@ -2,6 +2,12 @@
 
 <img src="https://github.com/orlof/xcb3-gfx/blob/main/images/lib_ui.png" width="400" height="300" />
 
+## Features
+- Easy to use
+- Joystick 1, 2 and keyboard
+- Supports static panels and JRPG style temporary panels
+- Versatile framework that can support menus, checkboxes, radiobuttons, distributor panels, warnings...
+
 ## Installation Instructions
 
 1. Copy the lib_ui.bas file to your project folder.
