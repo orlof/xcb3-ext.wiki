@@ -45,4 +45,4 @@ Access a suite of utilities and tools that streamline development tasks, from fi
 | lib-sysinfo.bas | 1.0 |Library to detect to NTSC/PAL, 50/60Hz and SID chip |
 | lib-tod.bas | not yet released |Library to utilize Time Of Day clock |
 
-Embrace the excitement of a work in progress, and be a part of the journey as we expand the horizons of XC-Basic3 programming on the Commodore 64. Explore, contribute, and anticipate the forthcoming libraries that will continue to shape the future of this repository. Let's celebrate the retro charm and endless possibilities of the Commodore 64!
+Let's celebrate the retro charm and endless possibilities of the Commodore 64!
