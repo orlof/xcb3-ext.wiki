@@ -6,9 +6,11 @@ Welcome to a curated collection of practical routines extracted from my own game
 
 ### Graphics Enhancements: Dive into libraries that push the graphical boundaries of the Commodore 64
 
-|lib-gfx|1.0|[Bitmap Graphics Library](Bitmap-Graphics-Library) - lines, circles, text...|
-|lib-ui|1.0|[Character Mode UI Library](Character-Mode-UI-Library) - menus, checkboxes, radio buttons...|
-|lib-spr|not yet published|Sprites - multiplexing|
+| Library | Version | Description |
+|---------|---------|-------------|
+| lib-gfx | 1.0 | [Bitmap Graphics Library](Bitmap-Graphics-Library) - lines, circles, text...|
+| lib-ui | 1.0 | [Character Mode UI Library](Character-Mode-UI-Library) - menus, checkboxes, radio buttons...|
+| lib-spr | not yet published | Sprites - multiplexing|
 
 ### Sound and Music Modules: Elevate your projects with audio excellence using specialized libraries for creating and playing music, sound effects, and dynamic compositions on the SID chip. Stay tuned for upcoming modules that will expand the sonic possibilities of your programs.
 
