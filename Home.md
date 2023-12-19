@@ -23,13 +23,17 @@ Elevate your projects with audio excellence using specialized libraries for crea
 |lib-sid|not yet published|SID tunes|
 |lib-sfx|not yet published|Sound effects|
 
-Input and Control: Simplify user interactions with libraries dedicated to input handling, joystick support, and other control-related functionalities.
+### Input and Control
+
+Simplify user interactions with libraries dedicated to input handling, joystick support, and other control-related functionalities.
 
 | Library | Version |Description |
 |---------|---------|-------------|
 |lib-joy|1.0|Joystick input|
 
-Utilities and Tools: Access a suite of utilities and tools that streamline development tasks, from file handling to memory management. Expect regular updates as we introduce new tools to simplify your XC-Basic3 programming workflow.
+### Utilities and Tools
+
+Access a suite of utilities and tools that streamline development tasks, from file handling to memory management. Expect regular updates as we introduce new tools to simplify your XC-Basic3 programming workflow.
 
 | Library | Version |Description |
 |---------|---------|-------------|
