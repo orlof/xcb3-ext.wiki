@@ -56,6 +56,7 @@ Adjust the values as needed for your specific project requirements.
 
 Below is the detailed documentation for each subroutine provided by the XCB3-GFX library.
 
+***
 ### UiLattice
 #### UiLattice(X AS BYTE, Y AS BYTE, Width AS BYTE, Height AS BYTE, SC0 AS BYTE, SC1 AS BYTE, C0 AS BYTE, C1 AS BYTE)
 
@@ -70,6 +71,7 @@ Draws a fancy lattice pattern with alternating characters.
 - **SC1**: Screen code for character 1.
 - **C0**: Color for character 0.
 - **C1**: Color for character 1.
+***
 
 ### UiPetsciiToScreenCode
 #### UiPetsciiToScreenCode AS BYTE(Petscii AS BYTE)
@@ -80,11 +82,13 @@ Converts a PETSCII character to a screen code.
 
 **Returns**
 - BYTE screen code value
+***
 
 ### UiPanel.Dispose
 #### UiPanel.Dispose()
 
 Disposes of the panel and restores the screen behind it if SaveBg is set to TRUE.
+***
 
 ### UiPanel.SetEvents
 #### UiPanel.SetEvents(Up AS BYTE, Down AS BYTE, Left AS BYTE, Right AS BYTE, Fire AS BYTE)
@@ -111,6 +115,7 @@ Specifies the events that can trigger in WaitEvent().
 - **Fire**: Defines what happens when user presses the fire button
   - **TRUE**: EVENT_FIRE is triggered
   - **FALSE**: EVENT_FIRE is not triggered
+***
 
 ### UiPanel.SetFocus
 #### UiPanel.SetFocus(Focus AS BYTE)
@@ -119,6 +124,7 @@ Sets or removes the focus from the panel by redrawing the border.
 
 **Parameters**
 - **Focus**: Boolean value.
+***
 
 ### UiPanel.Init
 #### Init(Title AS String*20, X AS BYTE, Y AS BYTE, Width AS BYTE, Height AS BYTE, SaveBg AS BYTE)
@@ -131,6 +137,7 @@ Initializes a panel with the specified parameters.
 - **Width**: The width of the panel, including the borders.
 - **Height**: The height of the panel, including the borders.
 - **SaveBg**: If TRUE, the background is restored when panel is disposed.
+***
 
 ### WaitEvent
 #### WaitEvent(AllowRepeat AS BYTE)
@@ -152,6 +159,7 @@ Waits for the user to trigger an event.
     - EVENT_RIGHT
     - EVENT_FIRE
   - see SetEvents()
+***
 
 ### Text Methods
 
@@ -168,6 +176,7 @@ Adds left-aligned text to the panel.
   - **TRUE**: text can be selected
   - **FALSE**: the text is a non-selectable label
 
+***
 
 #### Left(X AS BYTE, Y AS BYTE, Text AS String*20, TextColor AS BYTE, Focusable AS BYTE)
 Adds left-aligned text to the panel at a specified X and Y coordinate.
@@ -180,6 +189,7 @@ Adds left-aligned text to the panel at a specified X and Y coordinate.
 - **Focusable**:
   - **TRUE**: text can be selected
   - **FALSE**: the text is a non-selectable label
+***
 
 #### Right(Y AS BYTE, Text AS String*20, TextColor AS BYTE, Focusable AS BYTE)
 Adds right-aligned text to the panel.
@@ -191,6 +201,7 @@ Adds right-aligned text to the panel.
 - **Focusable**:
   - **TRUE**: text can be selected
   - **FALSE**: the text is a non-selectable label
+***
 
 #### Right(X AS BYTE, Y AS BYTE, Text AS String*20, TextColor AS BYTE, Focusable AS BYTE)
 Adds right-aligned text to the panel at a specified X and Y coordinate.
@@ -203,6 +214,7 @@ Adds right-aligned text to the panel at a specified X and Y coordinate.
 - **Focusable**:
   - **TRUE**: text can be selected
   - **FALSE**: the text is a non-selectable label
+***
 
 #### Center(Y AS BYTE, Text AS String*20, TextColor AS BYTE, Focusable AS BYTE)
 Adds centered text to the panel.
@@ -214,6 +226,7 @@ Adds centered text to the panel.
 - **Focusable**:
   - **TRUE**: text can be selected
   - **FALSE**: the text is a non-selectable label
+***
 
 #### Center(X AS BYTE, Y AS BYTE, Text AS String*20, TextColor AS BYTE, Focusable AS BYTE)
 Adds centered text to the panel at a specified X and Y coordinate.
@@ -226,6 +239,7 @@ Adds centered text to the panel at a specified X and Y coordinate.
 - **Focusable**:
   - **TRUE**: text can be selected
   - **FALSE**: the text is a non-selectable label
+***
 
 ## Example
 
