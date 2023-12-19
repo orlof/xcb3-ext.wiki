@@ -6,6 +6,7 @@
 - Easy to use
 - Joystick 1, 2 and keyboard
 - Supports static panels and JRPG style temporary panels
+- Visually configurable - colors, frames, background
 - Versatile framework that can support menus, checkboxes, radiobuttons, distributor panels, warnings...
 
 ## Example
