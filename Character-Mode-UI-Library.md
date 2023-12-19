@@ -154,30 +154,32 @@ Disposes of the panel and restores the screen behind it if SaveBg is set to TRUE
 ***
 
 ### UiPanel.SetEvents
-#### UiPanel.SetEvents(Up AS BYTE, Down AS BYTE, Left AS BYTE, Right AS BYTE, Fire AS BYTE)
+#### UiPanel.SetEvents(Events AS BYTE)
 
 Specifies the events that can trigger in WaitEvent().
 
 **Parameters**
-- **Up**: Defines what happens when user navigates up from the top row
-  - **TRUE**: EVENT_UP is triggered
-  - **FALSE**: focus wraps to the bottom
+- **Events**: Combination (OR'ed) of EVENT_* constants
 
-- **Down**: Defines what happens when user navigates down from the last row
-  - **TRUE**: EVENT_DOWN is triggered
-  - **FALSE**: focus wraps to the top
+- **EVENT_UP**: Defines what happens when user navigates up from the top row
+  - **Defined**: EVENT_UP is triggered
+  - **Not defined**: focus wraps to the bottom
 
-- **Left**: Defines what happens when user navigates left
-  - **TRUE**: EVENT_LEFT is triggered
-  - **FALSE**: EVENT_LEFT is not triggered
+- **EVENT_DOWN**: Defines what happens when user navigates down from the last row
+  - **Defined**: EVENT_DOWN is triggered
+  - **Not defined**: focus wraps to the top
 
-- **Right**: Defines what happens when user navigates right
-  - **TRUE**: EVENT_RIGHT is triggered
-  - **FALSE**: EVENT_RIGHT is not triggered
+- **EVENT_LEFT**: Defines what happens when user navigates left
+  - **Defined**: EVENT_LEFT is triggered
+  - **Not defined**: EVENT_LEFT is not triggered
 
-- **Fire**: Defines what happens when user presses the fire button
-  - **TRUE**: EVENT_FIRE is triggered
-  - **FALSE**: EVENT_FIRE is not triggered
+- **EVENT_RIGHT**: Defines what happens when user navigates right
+  - **Defined**: EVENT_RIGHT is triggered
+  - **Not defined**: EVENT_RIGHT is not triggered
+
+- **EVENT_FIRE**: Defines what happens when user presses the fire button
+  - **Defined**: EVENT_FIRE is triggered
+  - **Not defined**: EVENT_FIRE is not triggered
 ***
 
 ### UiPanel.SetFocus
