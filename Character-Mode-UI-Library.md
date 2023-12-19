@@ -16,8 +16,6 @@ INCLUDE "lib_ui.bas"
 CONST FALSE                 = 0
 CONST TRUE                  = 255
 
-DECLARE SUB InfoPanel(Msg AS STRING*18) STATIC
-
 'Draw background pattern
 CALL UiLattice(0, 0, 40, 25, 81, 81+128, 10, 13)
 
@@ -26,42 +24,30 @@ DIM RootPanel AS UiPanel
 'Set title, position, size and store background
 CALL RootPanel.Init("demo", 5, 5, 15, 15, TRUE)
 
-'Trigger only EVENT_LEFT or EVENT_FIRE
-CALL RootPanel.SetEvents(EVENT_LEFT OR EVENT_FIRE)
+'Trigger only EVENT_FIRE
+CALL RootPanel.SetEvents(EVENT_FIRE)
 
 'Print to specified rows with yellow and make to rows focusable
 RootPanel.Selected = 0
-CALL RootPanel.Left(0, "choice 1", 7, TRUE)
-CALL RootPanel.Left(1, "choice 2", 7, TRUE)
-CALL RootPanel.Left(2, "choice 3", 7, TRUE)
+CALL RootPanel.Left(0, "border", 7, TRUE)
+CALL RootPanel.Left(1, "background", 7, TRUE)
+CALL RootPanel.Left(3, "exit", 7, TRUE)
 
 DO
     CALL RootPanel.WaitEvent(FALSE)
-    CALL RootPanel.SetFocus(FALSE)
 
-    SELECT CASE RootPanel.Event
-        CASE EVENT_FIRE
-            CALL InfoPanel("choice " + STR$(RootPanel.Selected))
-        CASE EVENT_LEFT
+    SELECT CASE RootPanel.Selected
+        CASE 0
+            POKE $d020, PEEK($d020)+1
+        CASE 1
+            POKE $d021, PEEK($d021)+1
+        CASE 3
             EXIT DO
     END SELECT
-    CALL RootPanel.SetFocus(TRUE)
 LOOP
 
 CALL RootPanel.Dispose()
 END
-
-SUB InfoPanel(Msg AS STRING*18) STATIC
-    DIM Panel AS UiPanel
-    CALL Panel.Init("info", 10, 10, 20, 5, TRUE)
-    CALL Panel.SetEvents(FALSE, FALSE, FALSE, FALSE, TRUE)
-
-    CALL Panel.Center(1, Msg, 7, FALSE)
-
-    CALL Panel.WaitEvent(FALSE)
-
-    CALL Panel.Dispose()
-END SUB
 ```
 
 ## Installation Instructions
