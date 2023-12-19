@@ -2,6 +2,8 @@
 
 _A Collection of XC-Basic3 libraries for legendary Commodore 64!_
 
+***
+
 Welcome to a curated collection of practical routines extracted from my own game development experiences. These libraries represent a compilation of valuable resources derived from my projects, designed to serve as standalone entities for your programming needs. Explore these libraries as a toolkit born from real-world game development, ready to enhance your projects with tried-and-true functionalities.
 
 ## Key Features:
