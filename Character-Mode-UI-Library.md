@@ -84,6 +84,19 @@ Converts a PETSCII character to a screen code.
 - BYTE screen code value
 ***
 
+### UiPanel.Init
+#### Init(Title AS String*20, X AS BYTE, Y AS BYTE, Width AS BYTE, Height AS BYTE, SaveBg AS BYTE)
+Initializes a panel with the specified parameters.
+
+**Parameters**
+- **Title**: The title of the panel (max length is 20 characters).
+- **X**: The X-coordinate of the top-left border.
+- **Y**: The Y-coordinate of the top-left border.
+- **Width**: The width of the panel, including the borders.
+- **Height**: The height of the panel, including the borders.
+- **SaveBg**: If TRUE, the background is restored when panel is disposed.
+***
+
 ### UiPanel.Dispose
 #### UiPanel.Dispose()
 
@@ -124,19 +137,6 @@ Sets or removes the focus from the panel by redrawing the border.
 
 **Parameters**
 - **Focus**: Boolean value.
-***
-
-### UiPanel.Init
-#### Init(Title AS String*20, X AS BYTE, Y AS BYTE, Width AS BYTE, Height AS BYTE, SaveBg AS BYTE)
-Initializes a panel with the specified parameters.
-
-**Parameters**
-- **Title**: The title of the panel (max length is 20 characters).
-- **X**: The X-coordinate of the top-left border.
-- **Y**: The Y-coordinate of the top-left border.
-- **Width**: The width of the panel, including the borders.
-- **Height**: The height of the panel, including the borders.
-- **SaveBg**: If TRUE, the background is restored when panel is disposed.
 ***
 
 ### WaitEvent
