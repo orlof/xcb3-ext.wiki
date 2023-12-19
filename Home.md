@@ -8,7 +8,7 @@ Welcome to a curated collection of practical routines extracted from my own game
 
 Dive into libraries that push the graphical boundaries of the Commodore 64
 
-| Library | Version | Description |
+| Library | Version |Description |
 |---------|---------|-------------|
 | lib-gfx | 1.0 | [Bitmap Graphics Library](Bitmap-Graphics-Library) - lines, circles, text...|
 | lib-ui | 1.0 | [Character Mode UI Library](Character-Mode-UI-Library) - menus, checkboxes, radio buttons...|
