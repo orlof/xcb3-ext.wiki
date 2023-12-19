@@ -14,9 +14,9 @@ Dive into libraries that push the graphical boundaries of the Commodore 64
 
 | Library | Version |Description |
 |---------|---------|-------------|
-| lib-gfx | 1.0 | [Bitmap Graphics Library](Bitmap-Graphics-Library) - lines, circles, text...|
-| lib-ui | 1.0 | [Character Mode UI Library](Character-Mode-UI-Library) - menus, checkboxes, radio buttons...|
-| lib-spr | not yet published | Sprites - multiplexing|
+| lib-gfx.bas | 1.0 | [Bitmap Graphics Library](Bitmap-Graphics-Library) - lines, circles, text...|
+| lib-ui.bas | 1.0 | [Character Mode UI Library](Character-Mode-UI-Library) - menus, checkboxes, radio buttons...|
+| lib-spr.bas | not yet published | Sprites - multiplexing|
 
 ### Sound and Music Modules
 
@@ -24,8 +24,8 @@ Elevate your projects with audio excellence using specialized libraries for crea
 
 | Library | Version |Description |
 |---------|---------|-------------|
-|lib-sid|not yet published|SID tunes|
-|lib-sfx|not yet published|Sound effects|
+| lib-sid.bas | not yet published |SID tunes |
+| lib-sfx.bas | not yet published |Sound effects |
 
 ### Input and Control
 
@@ -33,7 +33,7 @@ Simplify user interactions with libraries dedicated to input handling, joystick 
 
 | Library | Version |Description |
 |---------|---------|-------------|
-|lib-joy|1.0|Joystick input|
+| lib-joy.bas | 1.0 |Joystick input |
 
 ### Utilities and Tools
 
@@ -41,8 +41,8 @@ Access a suite of utilities and tools that streamline development tasks, from fi
 
 | Library | Version |Description |
 |---------|---------|-------------|
-| lib-rnd |1.0|High performance random number generator|
-| lib-sysinfo| 1.0 | Library to detect to NTSC/PAL, 50/60Hz and SID chip |
-| lib-tod | not yet released | Library to utilize Time Of Day clock |
+| lib-rnd.bas |1.0|High performance random number generator|
+| lib-sysinfo.bas | 1.0 |Library to detect to NTSC/PAL, 50/60Hz and SID chip |
+| lib-tod.bas | not yet released |Library to utilize Time Of Day clock |
 
 Embrace the excitement of a work in progress, and be a part of the journey as we expand the horizons of XC-Basic3 programming on the Commodore 64. Explore, contribute, and anticipate the forthcoming libraries that will continue to shape the future of this repository. Let's celebrate the retro charm and endless possibilities of the Commodore 64!
