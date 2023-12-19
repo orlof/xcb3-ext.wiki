@@ -1,6 +1,6 @@
 # XC-Basic3 UI Library
 
-![](https://github.com/orlof/xcb3-gfx/blob/main/images/lib_ui.png)
+<img src="https://github.com/orlof/xcb3-gfx/blob/main/images/lib_ui.png" width="400" height="300" />
 
 ## Installation Instructions
 
