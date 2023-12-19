@@ -4,7 +4,9 @@ Welcome to a curated collection of practical routines extracted from my own game
 
 ## Key Features:
 
-### Graphics Enhancements: Dive into libraries that push the graphical boundaries of the Commodore 64
+### Graphics Enhancements
+
+Dive into libraries that push the graphical boundaries of the Commodore 64
 
 | Library | Version | Description |
 |---------|---------|-------------|
