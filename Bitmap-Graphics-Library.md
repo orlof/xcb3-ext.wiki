@@ -1,5 +1,7 @@
 # XCB3-GFX: Low Level Graphic Primitives Library
 
+![](images/lib_gfx.png)
+
 **XCB3-GFX Library Summary**:
 
 - **Purpose**: The XCB3-GFX library is tailored for drawing on C64 bitmaps, offering developers an array of graphic primitives.
