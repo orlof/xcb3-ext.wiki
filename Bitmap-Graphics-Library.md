@@ -1,6 +1,6 @@
 # XCB3-GFX: Low Level Graphic Primitives Library
 
-<img src="https://github.com/orlof/xcb3-gfx/blob/main/images/lib_gfx.png" width="400" height="300" />
+<img src="https://github.com/orlof/xcb3-ext/blob/main/images/lib_gfx.png" width="400" height="300" />
 
 **XCB3-GFX Library Summary**:
 
