@@ -1,6 +1,6 @@
 # XC-Basic3 UI Library
 
-<img src="https://github.com/orlof/xcb3-gfx/blob/main/images/lib_ui.png" width="400" height="300" />
+<img src="https://github.com/orlof/xcb3-ext/blob/main/images/lib_ui.png" width="400" height="300" />
 
 ## Features
 - Easy to use
