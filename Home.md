@@ -16,7 +16,8 @@ Dive into libraries that push the graphical boundaries of the Commodore 64
 |---------|---------|-------------|
 | lib-gfx.bas | 1.0 | [Bitmap Graphics Library](Bitmap-Graphics-Library) - lines, circles, text...|
 | lib-ui.bas | 1.0 | [Character Mode UI Library](Character-Mode-UI-Library) - menus, checkboxes, radio buttons...|
-| lib-spr.bas | not yet published | Sprites - multiplexing|
+| lib-mux16xcb.bas | 0.9 no docs | Pure XC=Basic 16 sprite multiplexing for learning and low capacity applications |
+| lib-mux24asm.bas | 0.9 no docs | 24 sprite multiplexing library that prefers dropping instead of flickering |
 
 ### Sound and Music Modules
 
