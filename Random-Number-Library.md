@@ -36,6 +36,8 @@ The library offers functions for generating random numbers across different rang
 
 The core of this library is the AX+ Tinyrand8 assembly routine, a compact and fast 8-bit random generator with a 16-bit internal state. Generator is just 15 bytes in size, executes in 18 cycles and has a period of 59,748.
 
+Algorithm is available at https://codebase64.org/doku.php?id=base:ax_tinyrand8
+
 ## Performance
 
 lib_rnd.bas offers a 45% speed improvement over the standard XC=BASIC3 random function. This enhancement is particularly beneficial for applications requiring frequent random number generation.
