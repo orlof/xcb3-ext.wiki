@@ -2,14 +2,14 @@
 
 ## Overview
 
-The XC=Basic3 Joystick Library simplifies the integration and management of joystick inputs for Commodore 64 applications, especially games. It abstracts away the complexities of reading joystick inputs, providing an easy way for developers to implement dynamic and intuitive control schemes.
+The XC=Basic3 Joystick Library simplifies the integration and management of joystick inputs for Commodore 64 applications, especially games. Joystick reading is not a difficult task with XC=Basic3 standard keywords, but lib_joy.bas provides convenience functions that I have found usable in many projects.
 
 ## Installation
 
 To incorporate the library into your XC=Basic3 program, include it at the beginning with the following line:
 
 ```basic
-INCLUDE "../libs/lib_joy.bas"
+INCLUDE "lib_joy.bas"
 ```
 
 Make sure that the path to lib_joy.bas accurately reflects your project's directory structure.
@@ -18,15 +18,15 @@ Make sure that the path to lib_joy.bas accurately reflects your project's direct
 
 The library defines two constants for joystick identification:
 
- - JOY1: Represents the first joystick.
- - JOY2: Represents the second joystick.
+ - JOY1: Represents the joystick in port 1
+ - JOY2: Represents the joystick in port 2
 
-These constants are essential for referencing the correct joystick in the library's functions.
+These constants are used in all functions to define the joystick you want to read. The only exception is JoyUpdate subroutine that automatically updates the state of both joysticks.
 
 ## Subroutines
 
 ### JoyUpdate()
-This function updates the joysticks' internal states and should be called at the start of each loop iteration to ensure the program is working with the most current input data.
+This function updates both joysticks' states and should be called at the start of each game loop iteration to ensure the program is working with the most current input data.
 
 ### Directional and Button Press Checks
 
@@ -45,6 +45,8 @@ JoyNr is the joystick identifier (JOY1 or JOY2).
  - JoyFireReleased(JoyNr): Detects if the fire button was released since the last update.
 
 ### Axis Movement Functions
+
+Convenience functions typically used to modify coordinates of moving game object. 
 
  - JoyXAxis(JoyNr): Returns -1, 0, or 1 for left, no movement, or right movement.
  - JoyYAxis(JoyNr): Returns -1, 0, or 1 for up, no movement, or down movement.
