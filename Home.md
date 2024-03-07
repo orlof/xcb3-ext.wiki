@@ -42,7 +42,7 @@ Access a suite of utilities and tools that streamline development tasks, from fi
 
 | Library | Version |Description |
 |---------|---------|-------------|
-| lib-rnd.bas |1.0|High performance random number generator|
+| lib-rnd.bas |1.0|[High performance random number generator](Random-Number-Library)|
 | lib-sysinfo.bas | 1.0 |Library to detect to NTSC/PAL, 50/60Hz and SID chip |
 | lib-time.bas | not yet released |Library to utilize Time Of Day clock |
 
