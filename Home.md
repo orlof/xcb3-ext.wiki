@@ -34,7 +34,7 @@ Simplify user interactions with libraries dedicated to input handling, joystick 
 
 | Library | Version |Description |
 |---------|---------|-------------|
-| lib-joy.bas | 1.0 |Joystick input |
+| [lib-joy.bas](Joystick-Library) | 1.0 |Joystick input |
 
 ### Utilities and Tools
 
