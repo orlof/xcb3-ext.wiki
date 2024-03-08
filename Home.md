@@ -42,8 +42,9 @@ Access a suite of utilities and tools that streamline development tasks, from fi
 
 | Library | Version |Description |
 |---------|---------|-------------|
-| lib-rnd.bas |1.0|[High performance random number generator](Random-Number-Library)|
-| lib-sysinfo.bas | 1.0 |Library to detect to NTSC/PAL, 50/60Hz and SID chip |
-| lib-time.bas | not yet released |Library to utilize Time Of Day clock |
+| lib_zx0.bas |1.0|[ZX0 Decompression Library](ZX0-Decompress-Library)|
+| lib_rnd.bas |1.0|[High performance random number generator](Random-Number-Library)|
+| lib_sysinfo.bas | 1.0 |Library to detect to NTSC/PAL, 50/60Hz and SID chip |
+| lib_time.bas | not yet released |Library to utilize Time Of Day clock |
 
 Let's celebrate the retro charm and endless possibilities of the Commodore 64!
