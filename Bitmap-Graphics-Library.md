@@ -203,7 +203,7 @@ This subroutine sets the desired graphics mode for display operations on the Com
 SetGraphicsMode(STANDARD_BITMAP_MODE)  ' This will set the graphics mode to STANDARD_BITMAP_MODE
 ```
 
-**Note**: Switching between modes will drastically alter the appearance of any existing screen content. Ensure that the desired mode is set before performing any drawing or display operations to achieve consistent visual results.
+**Note**: This routine may cause your raster interrupts to fail, since setting the graphics mode requires manipulation on register $D011 and that same register contains the eight bit of raster interrupt line. This routine always sets the bit 8 to 0, setting the next raster interrupt to happen between lines 0 and 255.
 
 [Back to TOC](#table-of-contents)
 
@@ -350,6 +350,9 @@ ScreenOn()  ' This restore the normal screen contents visible
 - Always ensure that the screen is turned back on after turning it off, especially before expecting any visual feedback or results on the screen.
 - There is no need to sync this operation to vertical blank as screen on/off is refreshed only between frames
 
+**Note**: This routine may cause your raster interrupts to fail, since screen enable bit is in register $D011 and that same register contains the eight bit of raster interrupt line. This routine always clears the raster interrupt line bit 8, setting the next raster interrupt to happen between lines 0 and 255.
+
+
 [Back to TOC](#table-of-contents)
 
 ---
@@ -375,6 +378,8 @@ ScreenOff()  ' This will cover the whole screen with border
 - It might be beneficial to use this subroutine during intense computational operations where every CPU cycle counts.
 - Remember to turn the screen back on, using a counterpart subroutine (if available), to display graphics or text after processing.
 - There is no need to sync this operation to vertical blank as screen on/off is refreshed only between frames
+
+**Note**: This routine may cause your raster interrupts to fail, since screen enable bit is in register $D011 and that same register contains the eight bit of raster interrupt line. This routine always clears the raster interrupt line bit 8, setting the next raster interrupt to happen between lines 0 and 255.
 
 [Back to TOC](#table-of-contents)
 
