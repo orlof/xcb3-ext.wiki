@@ -35,6 +35,8 @@ This function updates both joysticks' states and should be called at the start o
  - JoyLeft(JoyNr): Returns TRUE if the LEFT direction is active.
  - JoyRight(JoyNr): Returns TRUE if the RIGHT direction is active.
  - JoyFire(JoyNr): Returns TRUE if the FIRE button is active.
+ - JoyIdle(JoyNr): Returns TRUE if joystick is in the center position and fire button is not active.
+ - JoyCenter(JoyNr): Returns TRUE if joystick is in the center position.
 
 JoyNr is the joystick identifier (JOY1 or JOY2).
 
@@ -53,7 +55,7 @@ Convenience functions typically used to modify coordinates of moving game object
 
 ### Wait Functions
 
- - JoyWaitIdle(JoyNr): Halts execution until the joystick is in a neutral position.
+ - JoyWaitIdle(JoyNr): Halts execution until the joystick is in a neutral position and fire is not pressed.
  - JoyWaitClick(JoyNr): Waits for a complete click (press and release) of the fire button.
 
 ## Example Program
