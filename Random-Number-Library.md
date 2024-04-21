@@ -17,6 +17,26 @@ CALL SetSeed(123)
 
 You can replace 123 with any seed value of your choosing to start the sequence.
 
+## Number distribution
+
+By default, the library generates numbers that adhere to the user-requested range, ensuring a uniform distribution of output values.
+
+The library generates a random number and then applies a bitwise-AND operation to adjust the number to a range that closely approximates the desired upper limit. For example, to generate a number between 0 and 100, the library initially constrains the number to the range 0-127 by zeroing the seventh bit.
+
+If the resulting number exceeds the specified maximum (e.g., numbers 101-127 in this case), the library discards these outliers and regenerates numbers until a valid one is produced. This method ensures that all numbers within the specified range have an equal probability of occurring, providing a balanced distribution.
+
+### ALLOW_BIAS Mode
+
+By defining the `ALLOW_BIAS` constant, users can opt for a faster generation method at the cost of a non-uniform distribution. In this mode, if the generated number exceeds the specified maximum, the library subtracts the upper limit from this number to bring it within the desired range. While this ensures that a number is produced on each attempt—thereby increasing performance—some numbers will appear more frequently in the distribution, introducing a bias.
+
+This mode is particularly useful in scenarios where performance is critical and a perfectly balanced distribution is less crucial.
+
+```basic
+ASM
+ALLOW_BIAS
+END ASM
+````
+
 ## API Reference
 
 The library offers functions for generating random numbers across different ranges and data types. The functions available are as follows:
